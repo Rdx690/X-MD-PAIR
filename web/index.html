@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="VFX PAIRING — link your WhatsApp account with a pairing code.">
+  <title>VFX PAIRING — WhatsApp link code</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090b12;--panel:#111520;--panel2:#151a27;--line:#252b3c;--text:#f4f6fb;--muted:#9ca5b7;--green:#31dc8b;--violet:#9d82ff;--danger:#ff777f;--radius:25px}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;color:var(--text);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 8% 8%,#302361 0,transparent 32rem),radial-gradient(ellipse at 90% 90%,#123b36 0,transparent 30rem),var(--bg)}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+    a{color:inherit;text-decoration:none}.shell{position:relative;max-width:1120px;width:calc(100% - 40px);margin:auto;padding:27px 0 26px}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:55px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.12em;font-size:13px}
+    .brandmark{width:42px;height:42px;border:1px solid #ffffff25;border-radius:14px;background:linear-gradient(145deg,#1a2927,#19162e);display:grid;place-items:center;color:var(--green);box-shadow:inset 0 0 22px #31dc8b17}
+    .brandmark svg{width:23px;height:23px}.nav{display:flex;gap:9px;flex-wrap:wrap;justify-content:flex-end}.nav a,.link-card{border:1px solid var(--line);background:#10131bd9;border-radius:999px;color:#cbd1df;font-size:12px;font-weight:650;transition:.2s}
+    .nav a{padding:9px 13px}.nav a:hover,.link-card:hover{border-color:#31dc8b75;color:#fff;transform:translateY(-1px)}
+    .layout{display:grid;grid-template-columns:1.03fr .97fr;gap:clamp(35px,7vw,85px);align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 11px;border:1px solid #31dc8b40;border-radius:99px;background:#31dc8b0c;color:#9bf2c7;font-weight:700;font-size:11px;letter-spacing:.13em;text-transform:uppercase}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 13px var(--green)}
+    h1{margin:22px 0 13px;font-size:clamp(40px,6vw,70px);line-height:.98;letter-spacing:-.065em}h1 span{display:block;color:transparent;background:linear-gradient(95deg,#fff 5%,#bcaaff 47%,#6af0b2 100%);background-clip:text;-webkit-background-clip:text}
+    .lead{max-width:470px;color:#aab2c3;font-size:16px;margin:0 0 26px}.owner{display:flex;align-items:center;gap:11px;color:#d9deea;font-size:13px}.owner-mark{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#282342;color:#c5b5ff;font-size:12px;font-weight:800}
+    .steps{display:grid;gap:12px;margin-top:38px;max-width:470px}.step{display:flex;align-items:flex-start;gap:13px;color:#c2c8d5;font-size:13px}.step-no{flex:none;width:25px;height:25px;border-radius:8px;border:1px solid #343b4d;background:#131824;display:grid;place-items:center;color:var(--green);font-size:11px;font-weight:800}.step b{display:block;color:#f2f4f8;font-size:13px;margin:1px 0 2px}.step span{display:block;color:#8f99ac}
+    .card{border:1px solid #2b3243;border-radius:var(--radius);padding:clamp(22px,4vw,34px);background:linear-gradient(155deg,#151a27ee,#0e111aee);box-shadow:0 25px 90px #0007,inset 0 1px #ffffff0a;backdrop-filter:blur(16px)}.card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:24px}.card-head h2{font-size:21px;letter-spacing:-.03em;margin:0 0 5px}.card-head p{margin:0;color:var(--muted);font-size:13px}.secure-tag{white-space:nowrap;border:1px solid #31dc8b3b;color:#8eebba;background:#31dc8b0c;padding:6px 9px;border-radius:999px;font-size:10px;font-weight:700;letter-spacing:.04em}
+    label{display:block;color:#d3d8e4;font-size:12px;font-weight:700;margin:0 0 8px}.phone-row{display:grid;grid-template-columns:125px 1fr;gap:10px}.field{width:100%;height:51px;border:1px solid #30374a;border-radius:13px;background:#0b0e16;color:#f7f8fb;padding:0 14px;font:inherit;outline:none;transition:.18s}.field:focus{border-color:#6cdaa9;box-shadow:0 0 0 3px #31dc8b20}.field::placeholder{color:#687286}select.field{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23aeb7c8' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:30px}
+    .hint{display:flex;justify-content:space-between;gap:10px;color:#7f899b;font-size:11px;margin-top:8px}.checkline{display:flex;align-items:flex-start;gap:9px;margin:17px 0 20px;color:#98a2b5;font-size:11px;line-height:1.45}.checkline input{accent-color:var(--green);margin:2px 0 0;flex:none}
+    .primary{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;height:52px;border:0;border-radius:14px;color:#06130d;background:linear-gradient(100deg,#52e9a0,#9bf1ba);font:750 14px/1 inherit;cursor:pointer;box-shadow:0 10px 30px #31dc8b1c;transition:.2s}.primary:hover:not(:disabled){transform:translateY(-1px);filter:brightness(1.05)}.primary:disabled{opacity:.6;cursor:wait}.arrow{font-size:17px}.spinner{width:15px;height:15px;border:2px solid #10342244;border-top-color:#123824;border-radius:50%;animation:spin .7s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+    .result{display:none;margin-top:16px;padding:15px;border:1px solid #31dc8b55;border-radius:15px;background:#31dc8b0b}.result.show{display:block}.result.error{border-color:#ff777f55;background:#ff777f0b}.result-label{font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#a8b1c2}.result.error .result-label{color:#ff9ca2}.code-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px}.code{font:800 23px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;color:#aff4ca;overflow-wrap:anywhere}.copy{flex:none;border:1px solid #334052;background:#171e2a;color:#ecf3f9;border-radius:10px;padding:8px 11px;font-size:11px;font-weight:750;cursor:pointer}.result-note{margin:9px 0 0;color:#9da8b8;font-size:11px}.privacy{margin:15px 0 0;color:#7f8999;font-size:10px;line-height:1.5}.privacy strong{color:#c6ceda}
+    .community{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px}.link-card{padding:9px 12px;display:inline-flex;align-items:center;gap:8px;border-radius:12px}.link-card svg{width:15px;height:15px;color:var(--green)}
+    footer{display:flex;justify-content:space-between;gap:14px;align-items:center;border-top:1px solid #ffffff13;margin-top:54px;padding-top:18px;color:#768194;font-size:10px}.footer-links{display:flex;gap:15px;flex-wrap:wrap}.footer-links a:hover{color:#dce4ef}.footer-owner{color:#a6aebe}
+    @media(max-width:820px){.topbar{margin-bottom:36px}.layout{grid-template-columns:1fr;gap:32px}.intro{max-width:600px}.steps{margin-top:25px}.card{max-width:580px;width:100%;justify-self:center}footer{margin-top:34px}}
+    @media(max-width:520px){.shell{width:calc(100% - 28px);padding-top:16px}.topbar{align-items:flex-start;margin-bottom:34px}.brand{font-size:11px;gap:8px}.brandmark{width:36px;height:36px}.nav{gap:6px}.nav a{font-size:10px;padding:8px 9px}.eyebrow{font-size:9px}h1{font-size:47px}.lead{font-size:14px}.card{padding:20px 17px;border-radius:20px}.card-head h2{font-size:19px}.secure-tag{font-size:9px;padding:5px 7px}.phone-row{grid-template-columns:112px 1fr;gap:8px}.field{height:48px;padding-left:11px;font-size:14px}.hint{font-size:10px}.code{font-size:20px}.community{gap:7px}.link-card{font-size:11px;padding:8px 9px}footer{align-items:flex-start;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="VFX Pairing home">
+        <span class="brandmark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7.2 4.7c.5-.5 1.3-.4 1.7.2l1.5 2.6c.3.5.2 1.2-.2 1.6l-1 1c.8 1.7 2.1 3 3.8 3.8l1-1c.4-.4 1.1-.5 1.6-.2l2.6 1.5c.6.4.7 1.2.2 1.7l-1.1 1.2c-.7.7-1.8 1-2.8.7-4.7-1.4-8.1-4.8-9.5-9.5-.3-1 .0-2.1.7-2.8l1.5-1.5Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M14.5 5.5a5 5 0 0 1 4 4M14.5 2.5a8 8 0 0 1 7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+        <span>VFX <span style="color:#9ca5b7">PAIRING</span></span>
+      </a>
+      <nav class="nav" aria-label="Community links">
+        <a href="https://whatsapp.com/channel/0029Vb9GgMWLI8YZ2iiUtL3q" target="_blank" rel="noopener noreferrer">Channel</a>
+        <a href="https://github.com/Rdx690/X-MD-PAIR" target="_blank" rel="noopener noreferrer">Repository</a>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <section class="intro" aria-labelledby="page-title">
+        <div class="eyebrow"><span class="dot"></span> WhatsApp device linking</div>
+        <h1 id="page-title">VFX <span>PAIRING</span></h1>
+        <p class="lead">Link a device using WhatsApp’s phone-number pairing flow. Your code is for your account only—never share it with anyone.</p>
+        <div class="owner"><span class="owner-mark">SV</span><span>Built and maintained by <strong>SOURAJITVFX</strong></span></div>
+        <div class="steps" aria-label="How to link">
+          <div class="step"><span class="step-no">01</span><div><b>Enter your phone number</b><span>Choose your country code and enter the number linked to your WhatsApp account.</span></div></div>
+          <div class="step"><span class="step-no">02</span><div><b>Get your one-time code</b><span>Open WhatsApp → Linked devices → Link a device → Link with phone number.</span></div></div>
+          <div class="step"><span class="step-no">03</span><div><b>Confirm on your own phone</b><span>Enter the code in WhatsApp. Keep your account and any session message private.</span></div></div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="form-title">
+        <div class="card-head"><div><h2 id="form-title">Request pairing code</h2><p>Use only a number you own or are authorized to link.</p></div><span class="secure-tag">ONE-TIME CODE</span></div>
+        <form id="pair-form" novalidate>
+          <label for="country-code">WhatsApp phone number</label>
+          <div class="phone-row">
+            <select class="field" id="country-code" aria-label="Country calling code">
+              <option value="91" selected>🇮🇳 +91</option><option value="1">🇺🇸 +1</option><option value="44">🇬🇧 +44</option><option value="880">🇧🇩 +880</option><option value="977">🇳🇵 +977</option><option value="92">🇵🇰 +92</option><option value="971">🇦🇪 +971</option><option value="94">🇱🇰 +94</option><option value="65">🇸🇬 +65</option><option value="60">🇲🇾 +60</option><option value="62">🇮🇩 +62</option><option value="234">🇳🇬 +234</option><option value="27">🇿🇦 +27</option><option value="61">🇦🇺 +61</option><option value="55">🇧🇷 +55</option><option value="33">🇫🇷 +33</option><option value="49">🇩🇪 +49</option><option value="81">🇯🇵 +81</option><option value="7">🇷🇺 +7</option><option value="966">🇸🇦 +966</option>
+            </select>
+            <input class="field" id="phone-number" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="Mobile number" maxlength="15" aria-describedby="phone-hint" required>
+          </div>
+          <div class="hint" id="phone-hint"><span>Digits only; omit the leading 0</span><span id="digit-count">0 digits</span></div>
+          <label class="checkline"><input type="checkbox" id="ownership" required><span>I own this number or have the account holder’s permission to link it.</span></label>
+          <button class="primary" id="submit-button" type="submit"><span id="button-label">Generate pairing code</span><span class="arrow" id="button-icon" aria-hidden="true">↗</span></button>
+        </form>
+        <div class="result" id="result" role="status" aria-live="polite">
+          <div class="result-label" id="result-label">Your pairing code</div>
+          <div class="code-row"><code class="code" id="pair-code"></code><button class="copy" id="copy-button" type="button">Copy</button></div>
+          <p class="result-note" id="result-note">Enter this code in WhatsApp on your phone. Do not forward it.</p>
+        </div>
+        <p class="privacy"><strong>Privacy reminder:</strong> Your number is sent to the configured pairing service to request a code. Never share the pairing code or the session credentials sent after linking.</p>
+        <div class="community" aria-label="More VFX links">
+          <a class="link-card" href="https://chat.whatsapp.com/CDr52sDaUZF084Ln8pCnIx?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-11.1 6.6L4 19l.9-4.4A7.5 7.5 0 1 1 20 11.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 9.2c.8 2.2 1.9 3.3 4.1 4.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Support group</a>
+          <a class="link-card" href="https://whatsapp.com/channel/0029Vb9GgMWLI8YZ2iiUtL3q" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5.5h16v11H9l-5 3v-14Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8 9h8M8 13h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>WhatsApp channel</a>
+          <a class="link-card" href="https://github.com/Rdx690/X-MD-PAIR" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 19c-4.5 1.4-4.5-2.5-6.3-3m12.6 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.1-1.5 6.1-6.7A5.2 5.2 0 0 0 19.1 5a4.8 4.8 0 0 0-.1-3.8S17.8.9 15.3 2.6a13 13 0 0 0-7 0C5.8.9 4.6 1.2 4.6 1.2A4.8 4.8 0 0 0 4.5 5a5.2 5.2 0 0 0-1.4 3.8c0 5.2 3.1 6.4 6.1 6.7a3.4 3.4 0 0 0-.9 2.6V22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>GitHub repo</a>
+        </div>
+      </section>
+    </main>
+    <footer><span>© <span id="year"></span> VFX PAIRING <span class="footer-owner">· SOURAJITVFX</span></span><div class="footer-links"><a href="https://github.com/Rdx690/X-MD-PAIR" target="_blank" rel="noopener noreferrer">Source</a><a href="https://whatsapp.com/channel/0029Vb9GgMWLI8YZ2iiUtL3q" target="_blank" rel="noopener noreferrer">Channel</a><a href="https://chat.whatsapp.com/CDr52sDaUZF084Ln8pCnIx?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener noreferrer">Group</a></div></footer>
+  </div>
+  <script>
+    const form = document.getElementById('pair-form');
+    const numberInput = document.getElementById('phone-number');
+    const countrySelect = document.getElementById('country-code');
+    const result = document.getElementById('result');
+    const codeNode = document.getElementById('pair-code');
+    const submitButton = document.getElementById('submit-button');
+    const buttonLabel = document.getElementById('button-label');
+    const buttonIcon = document.getElementById('button-icon');
+    const digitCount = document.getElementById('digit-count');
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    numberInput.addEventListener('input', () => {
+      numberInput.value = numberInput.value.replace(/[^0-9]/g, '');
+      digitCount.textContent = `${numberInput.value.length} ${numberInput.value.length === 1 ? 'digit' : 'digits'}`;
+    });
+    function showError(message) {
+      result.classList.add('show', 'error');
+      document.getElementById('result-label').textContent = 'Could not generate code';
+      codeNode.textContent = message;
+      document.getElementById('copy-button').hidden = true;
+      document.getElementById('result-note').textContent = 'Check the number and pairing service, then try again.';
+    }
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const subscriber = numberInput.value.replace(/\D/g, '').replace(/^0+/, '');
+      const fullNumber = `${countrySelect.value}${subscriber}`;
+      if (!document.getElementById('ownership').checked) return showError('Confirm you own this number first.');
+      if (!/^\d{8,15}$/.test(fullNumber)) return showError('Enter a valid phone number with country code.');
+      result.classList.remove('show', 'error');
+      submitButton.disabled = true;
+      buttonLabel.textContent = 'Requesting code…';
+      buttonIcon.className = 'spinner';
+      buttonIcon.textContent = '';
+      try {
+        const response = await fetch('/api/pairing', { method: 'POST', headers: { Accept: 'application/json', 'Content-Type': 'application/json' }, body: JSON.stringify({ number: fullNumber }), cache: 'no-store' });
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok || typeof data.code !== 'string' || !data.code.trim()) throw new Error(data.error || 'Pairing service is unavailable. Please try again later.');
+        result.classList.add('show');
+        result.classList.remove('error');
+        document.getElementById('result-label').textContent = 'Your pairing code';
+        document.getElementById('copy-button').hidden = false;
+        codeNode.textContent = data.code.trim();
+        document.getElementById('result-note').textContent = 'Enter this code in WhatsApp on your phone. Do not forward it.';
+      } catch (error) {
+        showError(error.message || 'Could not reach the pairing service.');
+      } finally {
+        submitButton.disabled = false;
+        buttonLabel.textContent = 'Generate pairing code';
+        buttonIcon.className = '';
+        buttonIcon.textContent = '↗';
+      }
+    });
+    document.getElementById('copy-button').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(codeNode.textContent);
+        const button = document.getElementById('copy-button');
+        button.textContent = 'Copied';
+        setTimeout(() => { button.textContent = 'Copy'; }, 1400);
+      } catch {
+        document.getElementById('result-note').textContent = 'Clipboard access failed. Select and copy the code manually.';
+      }
+    });
+  </script>
+</body>
+</html>
